@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Indtekina 👋
 
-<!--
-**indtekina2/indtekina2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer who enjoys building software, solving problems, and understanding how things work under the hood.
 
-Here are some ideas to get you started:
+Currently exploring **Rust**, practicing **Data Structures & Algorithms**, and building full-stack applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+- 🦀 Exploring Rust and systems programming.
+- 🧩 Practicing DSA and algorithmic problem-solving.
+- 🔭 Developing [**Noor**](https://github.com/indtekina2/Noor), a Rust-based project.
+- 🌐 Building and experimenting with full-stack applications.
+
+## Tech Stack
+
+**Languages:** JavaScript, Rust, HTML, CSS
+
+**Frontend:** React, Vite, Tailwind CSS
+
+**Backend:** Node.js, Express
+
+**Database:** MongoDB
+
+**Tools:** Git, GitHub, Vercel
+
+## Featured Projects
+
+- [**Noor**](https://github.com/indtekina2/Noor) — A Rust project focused on document processing and compilation.
+- [**Study-Tracker**](https://github.com/indtekina2/Study-Tracker) — A MERN study tracking dashboard with authentication, study logs, and analytics.
+- [**LinkUp**](https://github.com/indtekina2/LinkUp) — A full-stack chat application with JWT authentication, group chats, and private conversations.
+- [**indtekina**](https://github.com/indtekina2/indtekina) — My personal website.
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=indtekina2&show_icons=true&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=indtekina2&layout=compact&hide_border=true)
+
+---
+
+📫 Find me here: [GitHub](https://github.com/indtekina2)
